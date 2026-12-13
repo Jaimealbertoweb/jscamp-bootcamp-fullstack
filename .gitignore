@@ -1,0 +1,23 @@
+# Node / JavaScript
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.vite/
+
+# Credenciales y configuraciones locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editores y sistema
+.DS_Store
+Thumbs.db
+.vscode/*.log
+
+# Archivos temporales
+*.tmp
+*.log
