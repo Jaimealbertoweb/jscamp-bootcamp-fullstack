@@ -1,6 +1,6 @@
-# Mi camino Full Stack JavaScript | JSCamp
+# Full Stack JavaScript | JSCamp
 
-Repositorio de aprendizaje de Jaime Lozano, siguiendo como referencia [JSCamp](https://www.jscamp.dev/).
+Repositorio de aprendizaje siguiendo como referencia [JSCamp](https://www.jscamp.dev/).
 
 ## Objetivo
 
@@ -16,7 +16,6 @@ Aprender a comprender, construir, revisar, probar y desplegar aplicaciones Full 
 - [Bloque activo: JSON, APIs y asincronía](03-javascript/10-json-apis/README.md)
 - [Informe histórico: instrucciones de conservación](00-documentacion/status-inicial.md)
 
-> Los temas vistos no se consideran automáticamente dominados. Las evidencias prácticas determinarán el nivel de consolidación.
 
 ## Publicación
 
