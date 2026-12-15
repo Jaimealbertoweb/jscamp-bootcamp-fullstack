@@ -1,9 +1,9 @@
 # Progreso de aprendizaje
 
-**Leyenda:** ✅ estudiado con buena comprensión inicial · 🟡 estudiado pero requiere consolidación · ⬜ pendiente · 🔵 bloque activo. No equivale a certificación ni a haber completado las clases oficiales.
+**Leyenda:** ✅ estudiado con buena comprensión · 🟡 estudiado pero requiere consolidación · ⬜ pendiente 
 
 ## 01. Introducción al bootcamp
-- 🟡 Objetivo Full Stack y estructura general
+- ✅Objetivo Full Stack y estructura general
 - ⬜ Entorno, terminal, Git y configuración de proyecto
 
 ## 02. HTML y CSS
@@ -20,7 +20,7 @@
 - 🟡 if/else, else if y switch
 - 🟡 for y while
 - 🟡 Desestructuración, spread y rest
-- 🔵 Repaso de fluidez con filter().map(); JSON y conceptos de API
+- 🟡Repaso de fluidez con filter().map(); JSON y conceptos de API
 - ⬜ JSON.parse/stringify, fetch real, promesas, async/await, errores HTTP
 - ⬜ DOM, eventos, módulos y Web Components
 - ⬜ Proyecto JavaScript integrado
@@ -58,5 +58,4 @@
 ## Proyecto transversal
 - ⬜ Aplicación Full Stack propia inspirada en el proyecto conductor DevJobs
 
-## Próximo checkpoint
-Resolver sin esqueleto una transformación `filter().map()`; explicar la diferencia entre JSON y objetos JavaScript; después iniciar `fetch()` con errores y estados de carga.
+
