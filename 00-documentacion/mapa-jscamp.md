@@ -1,6 +1,6 @@
 # Mapa de formación Full Stack JavaScript
 
-Fuente principal: [JSCamp](https://www.jscamp.dev/). 
+Fuente: [JSCamp](https://www.jscamp.dev/). 
 
 | Nº | Módulo |
 |---|---|
