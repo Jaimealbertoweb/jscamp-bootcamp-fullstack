@@ -1,15 +1,9 @@
 # Progreso de aprendizaje
 
-**Leyenda histórica:** ✅ estudiado con buena comprensión · 🟡 estudiado pero requiere consolidación · ⬜ pendiente
-
-> **Línea base conservada (17/12/2026):** los estados que siguen son los anotados antes de introducir el sistema de evidencias. No certifican por sí mismos un ejercicio autónomo aprobado. No se ha cambiado ningún nivel durante esta reorganización.
->
-> **Nuevo criterio:** ✅ comprensión explicada + ejercicio nuevo autónomo + depuración + evidencia verificable; 🟡 estudiado pero pendiente de consolidar; ⬜ no abordado. Consultar [metodología](00-documentacion/metodologia.md).
->
-> **Fuente del temario:** [índice de lecciones oficiales](00-documentacion/indice-lecciones.md). Los ejercicios añadidos se etiquetarán **[REFUERZO PROPIO]**, sin confundirse con las lecciones de JSCamp. 
+**Leyenda:** ✅ estudiado con buena comprensión · 🟡 estudiado pero requiere consolidación · ⬜ pendiente 
 
 ## 01. Introducción al bootcamp
-- ✅ Objetivo Full Stack y estructura general
+- ✅Objetivo Full Stack y estructura general
 - ⬜ Entorno, terminal, Git y configuración de proyecto
 
 ## 02. HTML y CSS
@@ -26,7 +20,7 @@
 - 🟡 if/else, else if y switch
 - 🟡 for y while
 - 🟡 Desestructuración, spread y rest
-- 🟡 Repaso de fluidez con filter().map(); JSON y conceptos de API
+- 🟡Repaso de fluidez con filter().map(); JSON y conceptos de API
 - ⬜ JSON.parse/stringify, fetch real, promesas, async/await, errores HTTP
 - ⬜ DOM, eventos, módulos y Web Components
 - ⬜ Proyecto JavaScript integrado
@@ -64,14 +58,4 @@
 ## Proyecto transversal
 - ⬜ Aplicación Full Stack propia inspirada en el proyecto conductor DevJobs
 
-## Evidencias y próximas evaluaciones (a completar al estudiar)
 
-No se han inventado resultados ni fechas de ejercicios anteriores. Al realizar una evaluación, añadir una fila con enlace relativo al archivo de código, test o acta y registrar el grado de ayuda.
-
-| Bloque o lección | Fecha | Autonomía (A/P/S/NE) | Evidencia verificable | Próxima acción |
-|---|---|---|---|---|
-| JavaScript: fundamentos y arrays | Pendiente | NE | Aún no enlazada | Hacer evaluación diagnóstica y ejercicios nuevos |
-| HTML/CSS: conocimientos previos | Pendiente | NE | Aún no enlazada | Validar con mini proyecto accesible y responsive |
-| Introducción: visión Full Stack | Pendiente | NE | Aún no enlazada | Revisar explicación y decisiones de arquitectura |
-
-**Importante:** no confundir la progresión de temas previos (arriba) con la realización de clases oficiales una por una. Cada lección estudiada se vinculará a su URL del [índice](00-documentacion/indice-lecciones.md) al aportar evidencia.
